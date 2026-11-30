@@ -126,17 +126,27 @@ function createPackagePhoto(photo, compact = false) {
     placeholder.hidden = false;
   }, { once: true });
   figure.append(image, placeholder);
+  if (photo.brinde || photo.label) {
+    const badge = document.createElement("span");
+    badge.className = photo.brinde ? "package-photo-badge package-photo-badge-gift" : "package-photo-badge";
+    badge.textContent = photo.brinde ? "Brinde" : photo.label;
+    figure.append(badge);
+  }
   return figure;
 }
 
 function renderPackage(item, index) {
   const card = document.createElement("article");
-  card.className = `package-card reveal${index === 0 ? " package-card-featured" : ""}`;
+  const hasPhotos = Boolean(item.images?.length || item.image);
+  card.className = `package-card reveal${hasPhotos ? "" : " package-card-text-only"}${index === 0 ? " package-card-featured" : ""}`;
   card.style.setProperty("--package-delay", `${Math.min(index * 55, 385)}ms`);
 
-  const media = document.createElement("div");
-  media.className = item.images ? `package-photos package-photos-strip package-photos-${item.images.length}` : "package-photos";
-  (item.images || [item]).forEach(photo => media.append(createPackagePhoto(photo, Boolean(item.images))));
+  let media = null;
+  if (hasPhotos) {
+    media = document.createElement("div");
+    media.className = item.images ? `package-photos package-photos-strip package-photos-${item.images.length}` : "package-photos";
+    (item.images || [item]).forEach(photo => media.append(createPackagePhoto(photo, Boolean(item.images))));
+  }
 
   const content = document.createElement("div");
   content.className = "package-card-content";
@@ -155,7 +165,23 @@ function renderPackage(item, index) {
     entry.textContent = text;
     list.append(entry);
   });
-  content.append(eyebrow, title, description, list);
+  content.append(eyebrow, title, description);
+  if (item.services?.length) {
+    const services = document.createElement("div");
+    services.className = "package-service-details";
+    item.services.forEach(service => {
+      const group = document.createElement("div");
+      group.className = "package-service-detail";
+      const name = document.createElement("strong");
+      name.textContent = service.name;
+      const text = document.createElement("p");
+      text.textContent = service.description;
+      group.append(name, text);
+      services.append(group);
+    });
+    content.append(services);
+  }
+  if (item.includes.length) content.append(list);
 
   const priceBlock = document.createElement("div");
   priceBlock.className = "package-pricing";
@@ -202,7 +228,8 @@ function renderPackage(item, index) {
   action.target = "_blank";
   action.rel = "noopener noreferrer";
   action.textContent = "Consultar e agendar ↗";
-  card.append(media, content, priceBlock, action);
+  if (media) card.append(media);
+  card.append(content, priceBlock, action);
   return card;
 }
 
