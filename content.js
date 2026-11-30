@@ -29,12 +29,11 @@ window.SALON = {
   packages: [
     {
       title: "Cronograma Premium",
-      eyebrow: "RITUAL DE TRATAMENTO",
-      description: "Reconstrução, hidratação e nutrição, todas finalizadas com escova. Produtos Olenka Professional.",
-      includes: ["Brinde especial"],
+      eyebrow: "PROGRAMA DE TRATAMENTO",
+      description: "Reconstrução, Hidratação e Nutrição. Todos finalizados com escova.",
+      includes: [],
       images: [
-        { src: "assets/packages/massagem.webp", alt: "Massagem relaxante durante a lavagem dos cabelos" },
-        { src: "assets/packages/olenka-nutricao.webp", alt: "Produtos Olenka Professional para nutrição capilar", fit: "contain" }
+        { src: "assets/packages/olenka-brinde.png", alt: "Shampoo e máscara Olenka Professional", fit: "contain", brinde: true }
       ],
       pricePix: "R$ 350,00",
       priceCard: "R$ 370,00",
@@ -42,14 +41,18 @@ window.SALON = {
     },
     {
       title: "Terapia Capilar",
-      eyebrow: "CUIDADO DO COURO CABELUDO",
-      description: "Pacote com 3 sessões quinzenais de argiloterapia, reflexologia e laserterapia. Não inclui escova.",
+      eyebrow: "3 SESSÕES QUINZENAIS",
+      description: "Não inclui escova.",
       includes: [],
       images: [
-        { src: "assets/packages/argiloterapia.jfif", alt: "Aplicação de argila no couro cabeludo" },
-        { src: "assets/packages/reflexologia.webp", alt: "Massagem relaxante durante a terapia capilar" },
-        { src: "assets/packages/massagem-couro-cabeludo.webp", alt: "Massagem no couro cabeludo" },
-        { src: "assets/laserterapia.jpg", alt: "Laserterapia capilar", placeholder: true }
+        { src: "assets/packages/argiloterapia.jfif", alt: "Aplicação de argila no couro cabeludo", label: "Argiloterapia" },
+        { src: "assets/packages/reflexologia.webp", alt: "Reflexologia capilar", label: "Reflexologia" },
+        { src: "assets/packages/laserterapia.jpg", alt: "Laserterapia capilar", label: "Laserterapia" }
+      ],
+      services: [
+        { name: "Argiloterapia", description: "Controla a oleosidade. Auxilia no tratamento da caspa, dermatite e psoríase." },
+        { name: "Reflexologia", description: "Ativa a circulação sanguínea, promove bem-estar e acalma." },
+        { name: "Laserterapia", description: "Photon LED para potencializar os resultados. Auxilia no crescimento do cabelo." }
       ],
       pricePix: "R$ 250,00",
       priceCard: "Consulte condições"
@@ -57,10 +60,8 @@ window.SALON = {
     {
       title: "Programa de Tratamento",
       eyebrow: "CUIDADO COMPLETO",
-      description: "Reconstrução, hidratação e nutrição. Todos os tratamentos são finalizados com escova.",
+      description: "Reconstrução, Hidratação e Nutrição. Todos finalizados com escova.",
       includes: [],
-      image: "assets/packages/programa-de-tratamento.png",
-      imageAlt: "Cabelos longos com mechas iluminadas",
       pricePix: "R$ 280,00",
       priceCard: "R$ 295,00",
       detail: "Exceto cabelos extra longos ou volumosos"
@@ -68,20 +69,16 @@ window.SALON = {
     {
       title: "Beleza dos Cabelos",
       eyebrow: "PROGRAMA DE TRATAMENTO",
-      description: "Um programa de cuidados com reconstrução, hidratação e nutrição.",
-      includes: ["Reconstrução", "Hidratação", "Nutrição"],
-      image: "assets/packages/programa-de-tratamento.png",
-      imageAlt: "Cabelos longos com mechas iluminadas",
+      description: "Reconstrução, Hidratação e Nutrição.",
+      includes: [],
       pricePix: "R$ 210,00",
       priceCard: "R$ 225,00"
     },
     {
       title: "Shake de Queratina",
       eyebrow: "CORTE + ESCOVA",
-      description: "Tratamento com queratina acompanhado de corte e escova.",
-      includes: ["Shake de queratina", "Corte", "Escova"],
-      image: "assets/packages/shake-queratina-corte-escova.jpg",
-      imageAlt: "Cabelos castanhos com reflexos iluminados",
+      description: "Shake de Queratina + Corte + Escova.",
+      includes: [],
       pricePix: "R$ 150,00",
       priceCard: "R$ 159,90",
       detail: "Exceto cabelos extra longos ou volumosos"
@@ -89,10 +86,8 @@ window.SALON = {
     {
       title: "Shake de Queratina",
       eyebrow: "ESCOVA",
-      description: "Um cuidado de queratina com finalização em escova.",
-      includes: ["Shake de queratina", "Escova"],
-      image: "assets/packages/shake-queratina-corte-escova.jpg",
-      imageAlt: "Cabelos castanhos com reflexos iluminados",
+      description: "Shake de Queratina + Escova.",
+      includes: [],
       pricePix: "R$ 110,00",
       priceCard: "R$ 117,90",
       detail: "Exceto cabelos extra longos ou volumosos"
@@ -100,10 +95,8 @@ window.SALON = {
     {
       title: "Hidratação + Corte + Escova",
       eyebrow: "OFERTA ESPECIAL",
-      description: "Uma pausa para hidratar, renovar o corte e sair com os fios finalizados.",
-      includes: ["Hidratação", "Corte", "Escova"],
-      image: "assets/packages/hidratacao-corte-escova.avif",
-      imageAlt: "Cabelos tratados com hidratação e escova",
+      description: "Hidratação + Corte + Escova.",
+      includes: [],
       pricePix: "R$ 120,00",
       priceCard: "R$ 128,90",
       detail: "Exceto cabelos extra longos ou volumosos"
@@ -113,8 +106,6 @@ window.SALON = {
       eyebrow: "4 VISITAS",
       description: "Venha lavar e tratar seus cabelos no salão, com água morna, massagem relaxante e o cuidado que seu cabelo merece.",
       includes: [],
-      image: "assets/packages/pacotes-mensais.jfif",
-      imageAlt: "Cabelos recebendo cuidados no salão",
       options: [
         { name: "Lavar e secar · 4 vezes", pricePix: "R$ 150,00", priceCard: "R$ 160,00" },
         { name: "Lavar e escovar · 4 vezes", pricePix: "R$ 220,00", priceCard: "R$ 226,00" }
