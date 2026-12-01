@@ -75,38 +75,49 @@ if (mapFrame) mapFrame.src = salon.mapsEmbedUrl;
 
 const gallery = document.querySelector("#gallery");
 const galleryMoreButton = document.querySelector("#gallery-more");
+const galleryLessButton = document.querySelector("#gallery-less");
 const initialGalleryCount = 12;
+const galleryBatchSize = 10;
+let visibleGalleryCount = initialGalleryCount;
 
 salon.gallery.forEach((item, index) => {
   const card = document.createElement("article");
-  card.className = `gallery-card gallery-card-${index + 1} reveal`;
+  card.className = "gallery-card gallery-card-" + (index + 1) + " reveal";
   if (index >= initialGalleryCount) card.classList.add("is-hidden");
-  card.innerHTML = `<img class="gallery-photo" src="${item.image}" alt="${item.alt}" loading="lazy" decoding="async">`;
+  card.innerHTML = '<img class="gallery-photo" src="' + item.image + '" alt="' + item.alt + '" loading="lazy" decoding="async">';
   gallery.append(card);
 });
 
-if (galleryMoreButton && salon.gallery.length > initialGalleryCount) {
+if (galleryMoreButton && galleryLessButton && salon.gallery.length > initialGalleryCount) {
   galleryMoreButton.hidden = false;
   galleryMoreButton.classList.add("reveal");
-  observeReveals([galleryMoreButton]);
+  galleryLessButton.classList.add("reveal");
+  observeReveals([galleryMoreButton, galleryLessButton]);
 
   galleryMoreButton.addEventListener("click", () => {
-    const expanded = galleryMoreButton.getAttribute("aria-expanded") !== "true";
-    const buttonTop = galleryMoreButton.getBoundingClientRect().top;
-    galleryMoreButton.setAttribute("aria-expanded", String(expanded));
-    const additionalCards = [...gallery.children].slice(initialGalleryCount);
-    additionalCards.forEach(card => card.classList.toggle("is-hidden", !expanded));
-    galleryMoreButton.innerHTML = expanded
-      ? 'Ver menos <span aria-hidden="true">↑</span>'
-      : 'Ver mais <span aria-hidden="true">↓</span>';
-    if (expanded) observeReveals(additionalCards);
-    else requestAnimationFrame(() => {
+    const start = visibleGalleryCount;
+    visibleGalleryCount = Math.min(visibleGalleryCount + galleryBatchSize, salon.gallery.length);
+    const newlyVisibleCards = [...gallery.children].slice(start, visibleGalleryCount);
+    newlyVisibleCards.forEach(card => card.classList.remove("is-hidden"));
+    galleryMoreButton.setAttribute("aria-expanded", "true");
+    galleryMoreButton.hidden = visibleGalleryCount >= salon.gallery.length;
+    galleryLessButton.hidden = false;
+    observeReveals(newlyVisibleCards);
+  });
+
+  galleryLessButton.addEventListener("click", () => {
+    const buttonTop = galleryLessButton.getBoundingClientRect().top;
+    visibleGalleryCount = initialGalleryCount;
+    [...gallery.children].slice(initialGalleryCount).forEach(card => card.classList.add("is-hidden"));
+    galleryMoreButton.setAttribute("aria-expanded", "false");
+    galleryMoreButton.hidden = salon.gallery.length <= initialGalleryCount;
+    galleryLessButton.hidden = true;
+    requestAnimationFrame(() => {
       const shift = galleryMoreButton.getBoundingClientRect().top - buttonTop;
       window.scrollTo({ top: window.scrollY + shift, behavior: "auto" });
     });
   });
 }
-
 const packageGrid = document.querySelector("#package-grid");
 
 function createPackagePhoto(photo, compact = false) {

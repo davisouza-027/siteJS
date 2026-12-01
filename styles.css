@@ -267,7 +267,7 @@ h1{font-size:clamp(44px,4.8vw,76px);line-height:1.02}
 .route-waze{background:linear-gradient(135deg,#f1faff,#e2f3fc);border-color:#c6e2f6;color:#1768a8}
 .route-button span{font-size:13px;margin-left:auto}
 .gallery-card.is-hidden{display:none}
-.gallery-more{min-width:148px;min-height:46px;display:flex;justify-content:center;align-items:center;gap:16px;margin:28px auto 0;padding:12px 22px;border:1px solid rgba(91,42,62,.22);border-radius:30px;background:linear-gradient(135deg,rgba(255,255,255,.9),rgba(242,226,229,.7));color:var(--wine-dark);font:600 11px "DM Sans",sans-serif;cursor:pointer;transition:transform .25s ease,box-shadow .25s ease,background .25s ease}
+.gallery-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:28px auto 0}.gallery-more{min-width:148px;min-height:46px;display:flex;justify-content:center;align-items:center;gap:16px;margin:0;padding:12px 22px;border:1px solid rgba(91,42,62,.22);border-radius:30px;background:linear-gradient(135deg,rgba(255,255,255,.9),rgba(242,226,229,.7));color:var(--wine-dark);font:600 11px "DM Sans",sans-serif;cursor:pointer;transition:transform .25s ease,box-shadow .25s ease,background .25s ease}
 .gallery-more:hover,.gallery-more:focus-visible{transform:translateY(-2px);box-shadow:0 10px 25px rgba(68,17,40,.12);outline-color:rgba(185,154,96,.65)}
 .gallery-more span{color:var(--gold);font-size:15px}
 .gallery-more[hidden]{display:none}
@@ -385,4 +385,3 @@ body[data-theme="dark"] .package-service-detail p{color:#c3b0b8}
 @media(max-width:760px){.package-grid{grid-template-columns:1fr}.package-photos-3{height:190px;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:1fr}.package-card-text-only .package-card-content{padding-top:21px}.package-card-content{padding:20px 18px 7px}.package-card h3{font-size:24px}.package-description{font-size:14px}.package-pricing{padding:15px 18px 12px}.package-price-pix{font-size:38px}.package-pix-label,.package-price-card,.package-detail{font-size:12px}.package-cta{margin:0 18px 17px;font-size:12px}}
 
 .package-pix-label[hidden],.package-price-card[hidden]{display:none!important}
-

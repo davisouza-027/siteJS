@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?20261201-1">
+  <link rel="stylesheet" href="styles.css?v=20261201-2">
 </head>
 <body>
   <header class="nav-shell">
@@ -95,7 +95,7 @@
       <div class="section-heading packages-heading">
         <div>
           <div class="section-kicker">CUIDADOS ESPECIAIS</div>
-          <h2 id="packages-title">Pacotes</h2>
+          <h2 id="packages-title">Pacotes <em>para você.</em></h2>
         </div>
         <p>Combinações especiais para cuidar dos fios e aproveitar seu momento no Studio.</p>
       </div>
@@ -110,9 +110,14 @@
         </div>
       </div>
       <div class="gallery" id="gallery"></div>
-      <button class="gallery-more" id="gallery-more" type="button" aria-expanded="false" hidden>
-        Ver mais <span aria-hidden="true">↓</span>
-      </button>
+      <div class="gallery-actions">
+        <button class="gallery-more" id="gallery-more" type="button" aria-expanded="false" hidden>
+          Ver mais <span aria-hidden="true">↓</span>
+        </button>
+        <button class="gallery-more" id="gallery-less" type="button" hidden>
+          Ver menos <span aria-hidden="true">↑</span>
+        </button>
+      </div>
     </section>
 
     <section class="visit" id="contato">
@@ -293,6 +298,6 @@
   </footer>
 
   <script src="content.js"></script>
-  <script src="script.js?20261201-1"></script>
+  <script src="script.js?v=20261201-2"></script>
 </body>
 </html>
