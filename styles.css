@@ -262,7 +262,8 @@ h1{font-size:clamp(44px,4.8vw,76px);line-height:1.02}
 .route-button{min-height:46px;width:100%;display:flex;align-items:center;gap:10px;padding:11px 14px;border:1px solid rgba(91,42,62,.14);border-radius:14px;font:600 11px "DM Sans",sans-serif;text-align:left;transition:transform .25s ease,box-shadow .25s ease,background .25s ease}
 .route-button:hover,.route-button:focus-visible{transform:translateY(-2px);box-shadow:0 10px 24px rgba(68,17,40,.12);outline-color:rgba(185,154,96,.65)}
 .route-brand-icon{width:40px;height:40px;flex:0 0 40px;display:block;object-fit:cover;border-radius:50%;overflow:hidden}
-.maps-brand-icon,.waze-brand-icon{background:#fff}
+.maps-brand-icon{background:#fff;clip-path:circle(46% at 50% 50%)}
+.waze-brand-icon{background:#fff}
 .route-maps{background:linear-gradient(135deg,#fff,#f4f8fd);border-color:#d8e4f2;color:#315b8c}
 .route-waze{background:linear-gradient(135deg,#f1faff,#e2f3fc);border-color:#c6e2f6;color:#1768a8}
 .route-button span{font-size:13px;margin-left:auto}
