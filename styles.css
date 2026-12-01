@@ -350,7 +350,22 @@ body[data-theme="dark"] .package-cta:hover{background:#f2e4e9;color:#38202c}
 @media(max-width:390px){.package-card-content{padding:14px 12px 3px}.package-pricing{padding:10px 12px 7px}.package-cta{margin:0 12px 12px}.package-card h3{font-size:17px}.package-photos{height:190px}.package-photos-strip{height:220px}}
 @media(prefers-reduced-motion:reduce){.package-card,.package-photo img,.package-cta,.package-card:hover{transition:none;transform:none}}
 
-/* Pacotes com texto direto e fotos apenas nos destaques */
+/* Primeiro pacote em teste: Cronograma Premium */
+html{scroll-behavior:smooth;scroll-padding-top:82px}
+.packages-section{scroll-margin-top:82px}
+.package-grid{max-width:560px;grid-template-columns:minmax(0,1fr);justify-content:center}
+.package-photos{height:auto;aspect-ratio:1/1}
+.package-photo{background:#4b0d20}
+.package-photo img{padding:0;object-fit:contain;opacity:1}
+.package-card-content{padding:23px 24px 8px}
+.package-eyebrow{font-size:9px}
+.package-card h3{font-size:27px}
+.package-description{min-height:0;font-size:13px;line-height:1.75}
+.package-price-pix{font-size:clamp(36px,5vw,46px)}
+.package-pix-label{font-size:12px}
+.package-price-card{font-size:12px}
+.package-detail{font-size:11px}
+.package-cta{font-size:12px;padding:13px 15px}
 .package-card-text-only .package-card-content{padding-top:24px}
 .package-card-text-only .package-description{min-height:0}
 .package-photos-3{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:1fr;gap:6px;padding:7px}
@@ -362,4 +377,5 @@ body[data-theme="dark"] .package-cta:hover{background:#f2e4e9;color:#38202c}
 .package-service-detail p{margin:3px 0 0;color:#7e7074;font-size:9px;line-height:1.6}
 body[data-theme="dark"] .package-service-detail{border-color:rgba(241,217,226,.12)}
 body[data-theme="dark"] .package-service-detail p{color:#c3b0b8}
-@media(max-width:760px){.package-photos-3{height:190px;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:1fr}.package-card-text-only .package-card-content{padding-top:21px}}
+@media(max-width:760px){.package-photos-3{height:190px;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:1fr}.package-card-text-only .package-card-content{padding-top:21px}.package-card-content{padding:20px 18px 7px}.package-card h3{font-size:24px}.package-description{font-size:12px}.package-pricing{padding:15px 18px 12px}.package-price-pix{font-size:38px}.package-pix-label,.package-price-card,.package-detail{font-size:11px}.package-cta{margin:0 18px 17px;font-size:11px}}
+
