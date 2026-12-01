@@ -54,6 +54,16 @@ window.SALON = {
   ],
   packages: [
     {
+      title: "Programa de Tratamento",
+      eyebrow: "TRATAMENTO COMPLETO",
+      description: "Reconstrução, hidratação e nutrição, todas finalizadas com escova.",
+      includes: [],
+      images: [{ src: "assets/packages/programa-tratamento.jpg", alt: "Programa de tratamento com reconstrução, hidratação e nutrição, finalizado com escova" }],
+      pricePix: "R$ 280,00",
+      priceCard: "R$ 295,00",
+      detail: "Exceto cabelos extra longos ou volumosos"
+    },
+    {
       title: "Cronograma Premium",
       eyebrow: "PROGRAMA DE TRATAMENTO",
       description: "Reconstrução, hidratação e nutrição, todas finalizadas com escova.",
