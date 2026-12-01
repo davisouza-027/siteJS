@@ -205,11 +205,12 @@ function renderPackage(item, index) {
     price.className = "package-price package-price-pix";
     price.textContent = item.pricePix;
     priceBlock.append(price);
-    const pixLabel = document.createElement("span");
-    pixLabel.className = "package-pix-label";
-    pixLabel.textContent = item.pricePixLabel || "no Pix";
-    if (item.pricePix === "Consulte o valor") pixLabel.hidden = true;
-    priceBlock.append(pixLabel);
+    if (item.pricePix !== "Consulte o valor" ) {
+      const pixLabel = document.createElement("span");
+      pixLabel.className = "package-pix-label";
+      pixLabel.textContent = item.pricePixLabel || "no Pix";
+      priceBlock.append(pixLabel);
+    }
     const cardPrice = document.createElement("span");
     cardPrice.className = "package-price-card";
     cardPrice.textContent = item.priceCard === "Consulte condições" ? "No cartão: consulte condições" : item.priceCard ? `${item.priceCard} ${item.paymentCardLabel || "no cartão"}` : "";
