@@ -116,8 +116,8 @@ window.SALON = {
       description: "Hidratação para recuperar o brilho, corte no seu estilo e finalização com escova.",
       includes: [],
       images: [{ src: "assets/packages/hidratacao-corte-escova.jpg", alt: "Oferta de hidratação, corte e escova" }],
-      pricePix: "Consulte o valor",
-      priceCard: ""
+      pricePix: "R$ 120,00",
+      priceCard: "R$ 128,90"
     },
     {
       title: "Tratamento para Cachos",
