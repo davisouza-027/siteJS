@@ -357,6 +357,7 @@ html{scroll-behavior:smooth;scroll-padding-top:82px}
 .package-photos{height:auto;aspect-ratio:1/1}
 .package-photo{background:#4b0d20}
 .package-photo img{padding:0;object-fit:contain;opacity:1}
+.package-photo-compact img{object-fit:cover}
 .package-card-content{padding:23px 24px 8px}
 .package-eyebrow{font-size:9px}
 .package-card h3{font-size:27px}

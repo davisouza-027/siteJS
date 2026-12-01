@@ -32,7 +32,7 @@ window.SALON = {
       eyebrow: "PROGRAMA DE TRATAMENTO",
       description: "Reconstrução, hidratação e nutrição, todas finalizadas com escova.",
       includes: ["Shampoo + máscara Olenka de brinde"],
-      images: [{ src: "assets/packages/cronograma-premium-web.jpg", alt: "Cronograma Premium com modelo e produtos Olenka de brinde", brinde: true }],
+      images: [{ src: "assets/packages/cronograma-premium-oferta.jpg", alt: "Cronograma Premium com modelo e shampoo e máscara Olenka de brinde", brinde: true }],
       pricePix: "R$ 350,00",
       priceCard: "R$ 370,00",
       detail: "Exceto cabelos extra longos ou volumosos"
@@ -40,12 +40,12 @@ window.SALON = {
     {
       title: "Tratamento Capilar",
       eyebrow: "CUIDADO COMPLETO",
-      description: "Um ritual personalizado para cuidar do couro cabeludo e dos fios.",
+      description: "Três sessões quinzenais em um ritual personalizado para cuidar do couro cabeludo e dos fios.",
       includes: [],
       images: [
         { src: "assets/packages/argiloterapia.jfif", alt: "Argiloterapia para o couro cabeludo", label: "Argiloterapia" },
         { src: "assets/packages/reflexologia.webp", alt: "Reflexologia capilar", label: "Reflexologia" },
-        { src: "assets/packages/laserterapia.jpg", alt: "Laserterapia capilar com luz LED", label: "Laserterapia LED" }
+        { src: "assets/packages/laserterapia-card.jpg", alt: "Laserterapia capilar com luz LED", label: "Laserterapia LED" }
       ],
       services: [
         { name: "Argiloterapia", description: "Ajuda a controlar a oleosidade e cuida do couro cabeludo." },
