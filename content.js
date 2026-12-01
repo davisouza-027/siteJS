@@ -67,7 +67,7 @@ window.SALON = {
       title: "Cronograma Premium",
       eyebrow: "PROGRAMA DE TRATAMENTO",
       description: "Reconstrução, hidratação e nutrição, todas finalizadas com escova.",
-      includes: ["Shampoo + máscara Olenka de brinde"],
+      includes: ["Brinde: Shampoo + Máscara Olenka"],
       images: [{ src: "assets/packages/cronograma-premium.jpg", alt: "Cronograma Premium com modelo e shampoo e máscara Olenka de brinde" }],
       pricePix: "R$ 350,00",
       priceCard: "R$ 370,00",
@@ -76,14 +76,9 @@ window.SALON = {
     {
       title: "Terapia Capilar",
       eyebrow: "CUIDADO COMPLETO",
-      description: "Três sessões quinzenais em um ritual personalizado para cuidar do couro cabeludo e dos fios.",
+      description: "Três sessões quinzenais para cuidado do couro cabeludo e dos fios.",
       includes: [],
       images: [{ src: "assets/packages/terapia-capilar.jpg", alt: "Terapia capilar com três sessões quinzenais" }],
-      services: [
-        { name: "Argiloterapia", description: "Ajuda a controlar a oleosidade e cuida do couro cabeludo." },
-        { name: "Reflexologia", description: "Massagem relaxante para estimular a circulação e cuidar dos fios." },
-        { name: "Laserterapia (Photon LED)", description: "Tecnologia que complementa o ritual de tratamento." }
-      ],
       pricePix: "R$ 250,00",
       priceCard: "",
       showPixLabel: false
