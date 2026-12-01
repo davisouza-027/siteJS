@@ -144,8 +144,8 @@ function renderPackage(item, index) {
   let media = null;
   if (hasPhotos) {
     media = document.createElement("div");
-    media.className = item.images ? `package-photos package-photos-strip package-photos-${item.images.length}` : "package-photos";
-    (item.images || [item]).forEach(photo => media.append(createPackagePhoto(photo, Boolean(item.images))));
+    media.className = item.images?.length > 1 ? `package-photos package-photos-strip package-photos-${item.images.length}` : "package-photos";
+    (item.images || [item]).forEach(photo => media.append(createPackagePhoto(photo, item.images?.length > 1)));
   }
 
   const content = document.createElement("div");
@@ -308,3 +308,4 @@ function observeReveals(elements) {
 }
 
 observeReveals(document.querySelectorAll(".reveal"));
+
