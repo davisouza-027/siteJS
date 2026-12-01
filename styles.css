@@ -384,3 +384,5 @@ body[data-theme="dark"] .package-service-detail{border-color:rgba(241,217,226,.1
 body[data-theme="dark"] .package-service-detail p{color:#c3b0b8}
 @media(max-width:760px){.package-grid{grid-template-columns:1fr}.package-photos-3{height:190px;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:1fr}.package-card-text-only .package-card-content{padding-top:21px}.package-card-content{padding:20px 18px 7px}.package-card h3{font-size:24px}.package-description{font-size:14px}.package-pricing{padding:15px 18px 12px}.package-price-pix{font-size:38px}.package-pix-label,.package-price-card,.package-detail{font-size:12px}.package-cta{margin:0 18px 17px;font-size:12px}}
 
+.package-pix-label[hidden],.package-price-card[hidden]{display:none!important}
+
