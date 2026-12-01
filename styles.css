@@ -353,7 +353,7 @@ body[data-theme="dark"] .package-cta:hover{background:#f2e4e9;color:#38202c}
 /* Primeiro pacote em teste: Cronograma Premium */
 html{scroll-behavior:smooth;scroll-padding-top:82px}
 .packages-section{scroll-margin-top:82px}
-.package-grid{max-width:560px;grid-template-columns:minmax(0,1fr);justify-content:center}
+.package-grid{max-width:1120px;grid-template-columns:repeat(3,minmax(0,1fr));justify-content:center}
 .package-photos{height:auto;aspect-ratio:1/1}
 .package-photo{background:#4b0d20}
 .package-photo img{padding:0;object-fit:contain;opacity:1}
@@ -375,7 +375,11 @@ html{scroll-behavior:smooth;scroll-padding-top:82px}
 .package-service-detail{padding-top:9px;border-top:1px solid rgba(91,42,62,.1)}
 .package-service-detail strong{color:var(--wine-dark);font-size:11px}
 .package-service-detail p{margin:3px 0 0;color:#7e7074;font-size:9px;line-height:1.6}
+.package-includes li{font-size:11px}
+.package-service-detail strong{font-size:13px}
+.package-service-detail p{font-size:11px}
+@media(max-width:1050px){.package-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 body[data-theme="dark"] .package-service-detail{border-color:rgba(241,217,226,.12)}
 body[data-theme="dark"] .package-service-detail p{color:#c3b0b8}
-@media(max-width:760px){.package-photos-3{height:190px;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:1fr}.package-card-text-only .package-card-content{padding-top:21px}.package-card-content{padding:20px 18px 7px}.package-card h3{font-size:24px}.package-description{font-size:12px}.package-pricing{padding:15px 18px 12px}.package-price-pix{font-size:38px}.package-pix-label,.package-price-card,.package-detail{font-size:11px}.package-cta{margin:0 18px 17px;font-size:11px}}
+@media(max-width:760px){.package-grid{grid-template-columns:1fr}.package-photos-3{height:190px;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:1fr}.package-card-text-only .package-card-content{padding-top:21px}.package-card-content{padding:20px 18px 7px}.package-card h3{font-size:24px}.package-description{font-size:14px}.package-pricing{padding:15px 18px 12px}.package-price-pix{font-size:38px}.package-pix-label,.package-price-card,.package-detail{font-size:12px}.package-cta{margin:0 18px 17px;font-size:12px}}
 

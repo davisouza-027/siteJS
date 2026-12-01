@@ -207,11 +207,13 @@ function renderPackage(item, index) {
     priceBlock.append(price);
     const pixLabel = document.createElement("span");
     pixLabel.className = "package-pix-label";
-    pixLabel.textContent = "no Pix";
+    pixLabel.textContent = item.pricePixLabel || "no Pix";
+    if (item.pricePix === "Consulte o valor") pixLabel.hidden = true;
     priceBlock.append(pixLabel);
     const cardPrice = document.createElement("span");
     cardPrice.className = "package-price-card";
-    cardPrice.textContent = item.priceCard === "Consulte condições" ? "No cartão: consulte condições" : `${item.priceCard} no cartão`;
+    cardPrice.textContent = item.priceCard === "Consulte condições" ? "No cartão: consulte condições" : item.priceCard ? `${item.priceCard} ${item.paymentCardLabel || "no cartão"}` : "";
+    if (!item.priceCard) cardPrice.hidden = true;
     priceBlock.append(cardPrice);
   }
 
