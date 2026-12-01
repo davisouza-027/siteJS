@@ -277,7 +277,7 @@ salon.categories.forEach((category, index) => {
   button.className = "category-tab";
   button.setAttribute("role", "tab");
   button.setAttribute("aria-selected", "false");
-  button.innerHTML = `<span>0${index + 1}</span>${category.name}<b>↗</b>`;
+  button.innerHTML = `<span class="category-tab-number">0${index + 1}</span><span class="category-tab-label">${category.name}</span><svg class="category-tab-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5 4h7v7"/></svg>`;
   button.addEventListener("click", () => showCategory(index));
   tabs.append(button);
 });
