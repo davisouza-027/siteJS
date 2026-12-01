@@ -205,7 +205,7 @@ function renderPackage(item, index) {
     price.className = "package-price package-price-pix";
     price.textContent = item.pricePix;
     priceBlock.append(price);
-    if (item.pricePix !== "Consulte o valor" ) {
+    if (item.pricePix !== "Consulte o valor" && item.showPixLabel !== false) {
       const pixLabel = document.createElement("span");
       pixLabel.className = "package-pix-label";
       pixLabel.textContent = item.pricePixLabel || "no Pix";
@@ -311,4 +311,3 @@ function observeReveals(elements) {
 }
 
 observeReveals(document.querySelectorAll(".reveal"));
-

@@ -32,35 +32,32 @@ window.SALON = {
       eyebrow: "PROGRAMA DE TRATAMENTO",
       description: "Reconstrução, hidratação e nutrição, todas finalizadas com escova.",
       includes: ["Shampoo + máscara Olenka de brinde"],
-      images: [{ src: "assets/packages/cronograma-premium-oferta.jpg", alt: "Cronograma Premium com modelo e shampoo e máscara Olenka de brinde", brinde: true }],
+      images: [{ src: "assets/packages/cronograma-premium.jpg", alt: "Cronograma Premium com modelo e shampoo e máscara Olenka de brinde" }],
       pricePix: "R$ 350,00",
       priceCard: "R$ 370,00",
       detail: "Exceto cabelos extra longos ou volumosos"
     },
     {
-      title: "Tratamento Capilar",
+      title: "Terapia Capilar",
       eyebrow: "CUIDADO COMPLETO",
       description: "Três sessões quinzenais em um ritual personalizado para cuidar do couro cabeludo e dos fios.",
       includes: [],
-      images: [
-        { src: "assets/packages/argiloterapia.jfif", alt: "Argiloterapia para o couro cabeludo", label: "Argiloterapia" },
-        { src: "assets/packages/reflexologia.webp", alt: "Reflexologia capilar", label: "Reflexologia" },
-        { src: "assets/packages/laserterapia-card.jpg", alt: "Laserterapia capilar com luz LED", label: "Laserterapia LED" }
-      ],
+      images: [{ src: "assets/packages/terapia-capilar.jpg", alt: "Terapia capilar com três sessões quinzenais" }],
       services: [
         { name: "Argiloterapia", description: "Ajuda a controlar a oleosidade e cuida do couro cabeludo." },
         { name: "Reflexologia", description: "Massagem relaxante para estimular a circulação e cuidar dos fios." },
         { name: "Laserterapia (Photon LED)", description: "Tecnologia que complementa o ritual de tratamento." }
       ],
-      pricePix: "Consulte o valor",
-      priceCard: ""
+      pricePix: "R$ 250,00",
+      priceCard: "",
+      showPixLabel: false
     },
     {
       title: "Shake de Queratina + Corte + Escova",
       eyebrow: "RECONSTRUÇÃO E FINALIZAÇÃO",
       description: "Tratamento para fortalecer e reconstruir os fios, com corte e escova.",
       includes: [],
-      images: [{ src: "assets/packages/shake-queratina.jpg", alt: "Shake de Queratina com corte e escova" }],
+      images: [{ src: "assets/packages/shake-de-queratina.jpg", alt: "Shake de Queratina com corte e escova" }],
       pricePix: "R$ 150,00",
       priceCard: "R$ 159,90",
       detail: "Exceto cabelos extra longos ou volumosos"
@@ -70,7 +67,7 @@ window.SALON = {
       eyebrow: "PROMO ESPECIAL",
       description: "Tratamento que fortalece, recupera e devolve brilho aos fios.",
       includes: [],
-      images: [{ src: "assets/packages/shake-queratina-promo.jpg", alt: "Promoção de Shake de Queratina com escova" }],
+      images: [{ src: "assets/packages/shake-queratina-escova.jpg", alt: "Promoção de Shake de Queratina com escova" }],
       pricePix: "R$ 110,00",
       priceCard: "R$ 117,90",
       detail: "Exceto cabelos extra longos ou volumosos"
@@ -101,7 +98,7 @@ window.SALON = {
       eyebrow: "BELEZA DOS CABELOS CACHEADOS",
       description: "Programa de reconstrução, hidratação e nutrição pensado para cabelos cacheados.",
       includes: [],
-      images: [{ src: "assets/packages/tratamento-cachos.jpg", alt: "Programa de tratamento para cabelos cacheados" }],
+      images: [{ src: "assets/packages/cacheados.jpg", alt: "Programa de tratamento para cabelos cacheados" }],
       pricePix: "R$ 210,00",
       priceCard: "R$ 225,00",
       paymentCardLabel: "no crédito",
@@ -151,4 +148,3 @@ window.SALON = {
     }
   ]
 };
-
