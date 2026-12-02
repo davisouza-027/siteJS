@@ -7,7 +7,7 @@ window.SALON = {
   addressUrl: "https://maps.app.goo.gl/MkZafj3RT21iiaKj9?g_st=ic",
   mapsEmbedUrl: "https://maps.google.com/maps?q=JS+Studio+Sal%C3%A3o+de+Beleza%2C+Rua+Jos%C3%A9+Rodrigues%2C+120%2C+Sumar%C3%A9%2C+SP&ll=-22.815572%2C-47.1684303&z=19&t=k&output=embed&hl=pt-BR",
   wazeUrl: "https://waze.com/ul?ll=-22.815572,-47.1684303&navigate=yes",
-  reviewUrl: "https://www.google.com/search?q=JS+Studio+Sal%C3%A3o+de+Beleza+-+Rua+Jos%C3%A9+Rodrigues+-+Jardim+Paraiso+II+%28Nova+Veneza%29%2C+Sumar%C3%A9+-+SP",
+ reviewUrl: "https://g.page/r/CbmCjYvnWINtEAE/review",
   gallery: [
     { image: "assets/cabelo-01.jpg", alt: "Cabelo escuro curto com corte em camadas e ondas" },
     { image: "assets/cabelo-02.jpg", alt: "Cabelo longo em tom acobreado com ondas" },
